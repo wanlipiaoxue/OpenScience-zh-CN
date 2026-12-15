@@ -1,0 +1,1398 @@
+{
+  "anndata": [
+    "AnnData",
+    "单细胞分析中用于保存带注释矩阵的数据结构。"
+  ],
+  "benchling-integration": [
+    "Benchling 集成",
+    "连接 Benchling 研发平台。"
+  ],
+  "bids": [
+    "BIDS 数据管理",
+    "组织神经科学与生物医学影像数据，查询和验证 BIDS 数据集并管理元数据与衍生文件。"
+  ],
+  "bioimage-analysis": [
+    "生物图像分析",
+    "分析细胞生物学显微图像。"
+  ],
+  "bionemo-nims": [
+    "BioNeMo NIM",
+    "NVIDIA 托管的科研服务，每个请求单独审批。"
+  ],
+  "biopython": [
+    "Biopython",
+    "综合分子生物学工具包。"
+  ],
+  "bioservices": [
+    "BioServices",
+    "通过统一的 Python 接口访问 40 多种生物信息学服务。"
+  ],
+  "bulk-rnaseq": [
+    "群体 RNA 测序",
+    "汇总批量 RNA 测序的质量、表达量、差异分析和可视化结果。"
+  ],
+  "cancer-genomics-analysis": [
+    "肿瘤基因组学",
+    "肿瘤基因组的计算分析。"
+  ],
+  "clinical-decision-support": [
+    "临床决策支持",
+    "为医药和临床研究编制队列分析及循证决策支持文档。"
+  ],
+  "clinical-imaging": [
+    "临床影像",
+    "分析临床影像与生理影像。"
+  ],
+  "clinical-reports": [
+    "临床报告",
+    "撰写病例、诊断、临床试验报告和患者病历文档。"
+  ],
+  "cobrapy": [
+    "COBRApy",
+    "基于约束的代谢模型工具。"
+  ],
+  "curated-bio-datasets": [
+    "生物数据集",
+    "精选计算生物学数据集的访问指南。"
+  ],
+  "deepspot-m": [
+    "DeepSpot-M",
+    "基于病理组织图像的空间转录组估计。"
+  ],
+  "deeptools": [
+    "deepTools",
+    "高通量测序数据分析工具包。"
+  ],
+  "dnanexus-integration": [
+    "DNAnexus 集成",
+    "连接 DNAnexus 云端基因组学平台。"
+  ],
+  "esm": [
+    "ESM",
+    "蛋白质语言模型及多模态表征工具。"
+  ],
+  "etetoolkit": [
+    "ETE 工具包",
+    "查看和分析系统发育树。"
+  ],
+  "flow-cytometry-analysis": [
+    "流式细胞术分析",
+    "处理和汇总流式细胞术数据。"
+  ],
+  "flowio": [
+    "FlowIO",
+    "解析 FCS 2.0 至 3.1 格式文件。"
+  ],
+  "folklore-variant-evidence": [
+    "Folklore 变异证据",
+    "提供遗传变异分类、基因资料、疾病关联和文献信息。"
+  ],
+  "genomic-coordinates": [
+    "基因组坐标",
+    "核对区间坐标、变异表示、参考组装和序列命名的一致性。"
+  ],
+  "genomic-intelligence": [
+    "Genomic Intelligence",
+    "托管的基因组语言模型分析服务。"
+  ],
+  "gget": [
+    "gget",
+    "使用命令行或 Python 查询 20 多个生物信息数据库。"
+  ],
+  "ginkgo-cloud-lab": [
+    "Ginkgo 云实验室",
+    "连接 Ginkgo Bioworks 云实验室管理平台。"
+  ],
+  "glycobiology": [
+    "糖生物学",
+    "糖基化位点及相关数据分析。"
+  ],
+  "glycoengineering": [
+    "糖工程",
+    "蛋白质糖基化研究工具。"
+  ],
+  "histolab": [
+    "HistoLab",
+    "全视野病理图像的切块与预处理。"
+  ],
+  "immunology-assays": [
+    "免疫学数据分析",
+    "对免疫学实验数据进行计算分析。"
+  ],
+  "lamindb": [
+    "LaminDB",
+    "可查询、可追溯、可复现的开放生物数据管理框架。"
+  ],
+  "latchbio-integration": [
+    "LatchBio 集成",
+    "连接 Latch 生物信息学平台。"
+  ],
+  "marker-panel-annotation": [
+    "标记面板注释",
+    "依据标记面板给细胞群添加注释，区分有证据和不确定的分类。"
+  ],
+  "microbial-dynamics": [
+    "微生物种群动态",
+    "微生物种群变化的建模与数据分析。"
+  ],
+  "molecular-cloning": [
+    "分子克隆",
+    "分子克隆模拟工具。"
+  ],
+  "neurokit2": [
+    "NeuroKit2",
+    "处理心电、脑电、呼吸、肌电等生理信号。"
+  ],
+  "neuropixels-analysis": [
+    "Neuropixels 分析",
+    "分析 Neuropixels 神经活动记录。"
+  ],
+  "nextflow": [
+    "Nextflow",
+    "管理 Nextflow 数据管线和 nf-core 工作流。"
+  ],
+  "omero-integration": [
+    "OMERO 集成",
+    "管理显微成像数据。"
+  ],
+  "opentrons-integration": [
+    "Opentrons 集成",
+    "对接 OT-2 和 Flex 的官方接口。"
+  ],
+  "pacsomatic": [
+    "PacSomatic",
+    "配对肿瘤与正常组织的基因组数据分析。"
+  ],
+  "pathml": [
+    "PathML",
+    "计算病理学工具包。"
+  ],
+  "pathogen-variant-surveillance": [
+    "病原体变异监测",
+    "查看公开的基因组监测统计信息。"
+  ],
+  "pathway-enrichment": [
+    "通路富集",
+    "分析并解释基因列表或排序数据的富集结果。"
+  ],
+  "pharmacology-wetlab": [
+    "药理实验数据",
+    "药理学实验的计算分析。"
+  ],
+  "phylogenetics": [
+    "系统发育分析",
+    "构建和分析系统发育树。"
+  ],
+  "polars-bio": [
+    "Polars Bio",
+    "基于 Polars 数据框的基因组区间处理与文件读写。"
+  ],
+  "protein-binder-design": [
+    "蛋白质结合研究",
+    "蛋白质结合分子的计算研究工具。"
+  ],
+  "protocolsio-integration": [
+    "protocols.io 集成",
+    "连接科研方案管理平台。"
+  ],
+  "pydeseq2": [
+    "PyDESeq2",
+    "基因差异表达的统计分析。"
+  ],
+  "pydicom": [
+    "pydicom",
+    "用 Python 读写 DICOM 医学影像文件。"
+  ],
+  "pyhealth": [
+    "PyHealth",
+    "使用临床数据进行医疗人工智能模型研究。"
+  ],
+  "pylabrobot": [
+    "PyLabRobot",
+    "兼容多个设备厂商的实验室自动化框架。"
+  ],
+  "pysam": [
+    "Pysam",
+    "基因组数据文件处理工具。"
+  ],
+  "relsa-severity-assessment": [
+    "RELSA 严重程度评估",
+    "评估动物研究中的多维严重程度及人道终点。"
+  ],
+  "scanpy": [
+    "Scanpy",
+    "单细胞 RNA 测序数据分析。"
+  ],
+  "scikit-bio": [
+    "scikit-bio",
+    "生物数据处理工具包。"
+  ],
+  "scikit-survival": [
+    "scikit-survival",
+    "使用 Python 进行生存分析和事件发生时间建模。"
+  ],
+  "scvelo": [
+    "scVelo",
+    "分析单细胞 RNA 速率。"
+  ],
+  "scvi-tools": [
+    "scvi-tools",
+    "用于单细胞组学数据的深度生成模型。"
+  ],
+  "structure-analysis": [
+    "结构分析",
+    "检查蛋白质结构、界面及相关指标的判定标准。"
+  ],
+  "synthetic-biology": [
+    "合成生物学",
+    "合成生物学模拟工具。"
+  ],
+  "tamarind": [
+    "Tamarind Bio",
+    "云端分子与结构生物学工具集合。"
+  ],
+  "tiledbvcf": [
+    "TileDB-VCF",
+    "高效存储和检索基因组变异数据。"
+  ],
+  "treatment-plans": [
+    "治疗计划文档",
+    "为临床各专科整理简明的 LaTeX 或 PDF 治疗计划。"
+  ],
+  "waypoint-bio": [
+    "Waypoint Bio",
+    "Outpost Bio 的微生物组基础模型、语料和评测资源。"
+  ],
+  "admet-prediction": [
+    "ADMET 预测",
+    "评估候选药物的吸收、分布、代谢、排泄和毒性。"
+  ],
+  "admet-reasoning": [
+    "ADMET 分析",
+    "提供带有机制解释的 ADMET 分析结果。"
+  ],
+  "analytical-method-validation": [
+    "分析方法验证",
+    "按适用的行业标准规划和记录分析方法的验证、确认与转移。"
+  ],
+  "atomistic-workflows": [
+    "原子尺度模拟",
+    "管理原子模拟软件、单位约定与收敛性检查。"
+  ],
+  "binding-affinity": [
+    "结合亲和力",
+    "汇总亲和力估计、能量与分子对接评分。"
+  ],
+  "cheminformatics-definitions": [
+    "化学信息学定义",
+    "区分 RDKit 描述符的不同定义并注明采用的约定。"
+  ],
+  "datamol": [
+    "Datamol",
+    "简化 RDKit 接口的 Python 封装。"
+  ],
+  "deepchem": [
+    "DeepChem",
+    "提供分子机器学习的特征处理方法和预置数据集。"
+  ],
+  "denovo-design": [
+    "从头设计",
+    "面向药物研究的分子生成工具。"
+  ],
+  "diffdock": [
+    "DiffDock",
+    "基于扩散模型的分子对接。"
+  ],
+  "drug-design": [
+    "药物设计",
+    "管理药物发现研究流程。"
+  ],
+  "framework-topology": [
+    "框架拓扑",
+    "从 CIF 晶体结构识别拓扑网络、配位序列及 RCSR 符号。"
+  ],
+  "hypogenic": [
+    "HypoGeniC",
+    "用大语言模型为表格数据生成和检验假设。"
+  ],
+  "matchms": [
+    "matchms",
+    "分析代谢组学数据的谱图相似性并识别化合物。"
+  ],
+  "medchem": [
+    "MedChem",
+    "药物化学筛选工具。"
+  ],
+  "molecular-docking": [
+    "分子对接",
+    "分子对接分析流程。"
+  ],
+  "molecular-dynamics": [
+    "分子动力学",
+    "使用 OpenMM 和 MDAnalysis 模拟并分析分子运动。"
+  ],
+  "molecular-optimization": [
+    "分子优化",
+    "先导化合物的迭代分析与评估。"
+  ],
+  "molecular-rag": [
+    "分子检索增强",
+    "检索相似化合物的已知性质，为模型预测提供参考。"
+  ],
+  "molecule-visualization": [
+    "分子可视化",
+    "绘制适合出版的分子图像。"
+  ],
+  "molfeat": [
+    "Molfeat",
+    "面向机器学习的分子特征提取工具，支持百余种方法。"
+  ],
+  "nmr-compound-inference": [
+    "核磁共振物质鉴定",
+    "分析一维氢谱或碳谱，绘制谱图和峰表，结合标准数据库列出候选化合物及证据。"
+  ],
+  "pkpd-modeling": [
+    "药代与药效建模",
+    "药代动力学和药效动力学的建模、模拟与统计分析。"
+  ],
+  "pocket-detection": [
+    "结合口袋识别",
+    "综合多种方法识别结合口袋并评估成药性。"
+  ],
+  "pyopenms": [
+    "pyOpenMS",
+    "质谱数据分析平台。"
+  ],
+  "pytdc": [
+    "PyTDC",
+    "治疗学公共数据资源。"
+  ],
+  "rdkit": [
+    "RDKit",
+    "用于分子数据处理的化学信息学工具包。"
+  ],
+  "smiles-validation": [
+    "SMILES 校验",
+    "检查 SMILES 表示的有效性及分子结构的一致性。"
+  ],
+  "structure-prediction": [
+    "结构预测",
+    "蛋白质结构预测工具。"
+  ],
+  "torchdrug": [
+    "TorchDrug",
+    "面向分子和蛋白质的 PyTorch 图神经网络工具。"
+  ],
+  "fireworks-ai-inference": [
+    "Fireworks AI 推理",
+    "支持无服务器和按需 GPU 部署的推理与微调平台。"
+  ],
+  "givemeanode-agent-compute": [
+    "GiveMeANode 算力",
+    "管理 GPU 节点、作业、存储和沙盒，支持预算限制与恢复，付费或破坏性操作须明确批准。"
+  ],
+  "lambda-gpu-cloud": [
+    "Lambda GPU 云",
+    "通过云端接口和 SSH 管理实例，计费或破坏性操作须事先批准。"
+  ],
+  "modal-serverless-gpu": [
+    "Modal 弹性算力",
+    "通过已配置的 Modal 账户运行获批的 CPU 或 GPU 作业。"
+  ],
+  "runpod-gpu-cloud": [
+    "RunPod GPU 云",
+    "查看产品信息并管理资源，付费或破坏性操作须明确批准。"
+  ],
+  "skypilot-multi-cloud-orchestration": [
+    "SkyPilot 多云调度",
+    "跨云调度机器学习任务并自动优化成本。"
+  ],
+  "tensorpool-gpu-cloud": [
+    "TensorPool GPU 云",
+    "管理 GPU 集群和作业，计费或破坏性操作须明确批准。"
+  ],
+  "tinker-fine-tuning": [
+    "Tinker 微调",
+    "使用 Thinking Machines Lab 的云训练接口微调大语言模型。"
+  ],
+  "tinker-training-cost": [
+    "Tinker 训练成本",
+    "计算 Tinker 微调任务的训练费用。"
+  ],
+  "together-ai-inference": [
+    "Together AI 推理",
+    "通过兼容 OpenAI 的接口使用 200 多个开源模型，支持推理、微调、向量表示、图像生成和批处理。"
+  ],
+  "vast-ai-gpu-cloud": [
+    "Vast.ai GPU 云",
+    "查看实时报价并管理市场实例，付费或破坏性操作须明确批准。"
+  ],
+  "arboreto": [
+    "Arboreto",
+    "基于表达数据的调控网络分析工具。"
+  ],
+  "audiocraft-audio-generation": [
+    "AudioCraft 音频生成",
+    "使用 PyTorch 从文字生成音乐或音效。"
+  ],
+  "denario": [
+    "Denario",
+    "覆盖数据分析到论文发表的多智能体科研助手。"
+  ],
+  "exploratory-data-analysis": [
+    "探索性数据分析",
+    "按用户所需的深度分析 200 多种格式的科研数据。"
+  ],
+  "gtars": [
+    "GTARS",
+    "提供 Python 接口的 Rust 高性能区间分析工具。"
+  ],
+  "matlab": [
+    "MATLAB",
+    "使用 MATLAB 或 GNU Octave 进行矩阵运算、数据分析、可视化和科学计算。"
+  ],
+  "multi-objective-optimization": [
+    "多目标优化",
+    "用帕累托方法平衡多项分子性质。"
+  ],
+  "networkx": [
+    "NetworkX",
+    "在 Python 中创建、分析和可视化复杂网络与图。"
+  ],
+  "optimize-for-gpu": [
+    "GPU 加速优化",
+    "使用 NVIDIA GPU 加速 Python 科学计算，并核验正确性和提速效果。"
+  ],
+  "pymc-bayesian-modeling": [
+    "PyMC 贝叶斯建模",
+    "使用 PyMC 建立贝叶斯模型。"
+  ],
+  "pymoo": [
+    "pymoo",
+    "多目标优化框架。"
+  ],
+  "rowan": [
+    "Rowan",
+    "提供 Python 接口的云端量子化学平台。"
+  ],
+  "scikit-learn": [
+    "scikit-learn",
+    "用 Python 进行机器学习。"
+  ],
+  "shap": [
+    "SHAP",
+    "分析特征对模型预测的贡献，解释模型行为。"
+  ],
+  "simpy": [
+    "SimPy",
+    "基于进程的 Python 离散事件模拟框架。"
+  ],
+  "slime-rl-training": [
+    "slime 强化学习",
+    "基于 Megatron 和 SGLang 的大语言模型强化学习后训练。"
+  ],
+  "statistical-analysis": [
+    "统计分析",
+    "选择统计检验、分析数据并撰写报告。"
+  ],
+  "statsmodels": [
+    "statsmodels",
+    "Python 统计建模库。"
+  ],
+  "sympy": [
+    "SymPy",
+    "在 Python 中进行符号数学运算。"
+  ],
+  "timesfm-forecasting": [
+    "TimesFM 预测",
+    "用 Google TimesFM 基础模型开展零样本时间序列预测。"
+  ],
+  "torch-geometric": [
+    "PyTorch Geometric",
+    "使用 PyG 构建图神经网络。"
+  ],
+  "umap-learn": [
+    "UMAP 降维",
+    "将高维数据映射到低维空间。"
+  ],
+  "aeon": [
+    "aeon",
+    "时间序列分类、回归、聚类、预测、异常检测、分段与相似性搜索。"
+  ],
+  "dask": [
+    "Dask",
+    "分布式处理超出内存容量的 pandas 或 NumPy 数据。"
+  ],
+  "datalad": [
+    "DataLad",
+    "检索、版本管理和发布科研数据集，记录可复现的计算过程。"
+  ],
+  "geomaster": [
+    "GeoMaster",
+    "覆盖遥感、地理信息系统、空间分析和地球观测机器学习等领域。"
+  ],
+  "geopandas": [
+    "GeoPandas",
+    "用 Python 处理 Shapefile、GeoJSON 和 GeoPackage 等地理矢量数据。"
+  ],
+  "hdf5-pde-data-loading": [
+    "偏微分方程数据加载",
+    "从 HDF5 文件读取 PDEBench、PhiFlow 和 JAX-CFD 等仿真数据。"
+  ],
+  "hugging-face-datasets": [
+    "Hugging Face 数据集",
+    "在 Hugging Face Hub 上创建和管理数据集。"
+  ],
+  "markitdown": [
+    "MarkItDown",
+    "将各类文件与办公文档转换为 Markdown。"
+  ],
+  "polars": [
+    "Polars",
+    "适合内存内处理的高速数据框库。"
+  ],
+  "ray-data": [
+    "Ray Data",
+    "面向机器学习任务的可扩展数据处理工具。"
+  ],
+  "vaex": [
+    "Vaex",
+    "处理和分析超出可用内存的海量表格数据。"
+  ],
+  "zarr-python": [
+    "Zarr",
+    "面向云存储的分块多维数组。"
+  ],
+  "alphafold-database": [
+    "AlphaFold 数据库",
+    "查询人工智能预测的蛋白质结构。"
+  ],
+  "biorxiv-database": [
+    "bioRxiv 数据库",
+    "检索 bioRxiv 预印本。"
+  ],
+  "brenda-database": [
+    "BRENDA 数据库",
+    "查询酶学数据。"
+  ],
+  "cellxgene-census": [
+    "CELLxGENE Census",
+    "访问单细胞公共数据集。"
+  ],
+  "chembl-database": [
+    "ChEMBL 数据库",
+    "查询生物活性分子与药物研究数据。"
+  ],
+  "clinicaltrials-database": [
+    "临床试验数据库",
+    "查询 ClinicalTrials.gov 登记信息。"
+  ],
+  "clinpgx-database": [
+    "ClinPGx 数据库",
+    "查询原 PharmGKB 平台的药物基因组学资料。"
+  ],
+  "clinvar-database": [
+    "ClinVar 数据库",
+    "查询 NCBI 收录的遗传变异临床意义。"
+  ],
+  "cosmic-database": [
+    "COSMIC 数据库",
+    "查询肿瘤突变数据。"
+  ],
+  "database-lookup": [
+    "公共数据库查询",
+    "通过公开接口查询、筛选和分页获取数据，记录来源。"
+  ],
+  "datacommons-client": [
+    "Data Commons 客户端",
+    "查询来自世界各地的公开统计数据。"
+  ],
+  "depmap": [
+    "DepMap",
+    "查询癌症依赖图谱的基因依赖性、药物敏感性和基因效应资料。"
+  ],
+  "drugbank-database": [
+    "DrugBank 数据库",
+    "查阅药物性质、相互作用、靶点、结构及药理资料。"
+  ],
+  "ena-database": [
+    "ENA 数据库",
+    "访问欧洲核苷酸档案。"
+  ],
+  "ensembl-database": [
+    "Ensembl 数据库",
+    "访问多物种基因组资料。"
+  ],
+  "fda-database": [
+    "FDA 数据库",
+    "查询药品、器械、不良事件、召回和监管申报资料。"
+  ],
+  "fred-economic-data": [
+    "FRED 经济数据",
+    "查询美联储及其他来源的经济时间序列。"
+  ],
+  "gene-database": [
+    "NCBI Gene",
+    "查询 NCBI 基因资料。"
+  ],
+  "geo-database": [
+    "GEO 数据库",
+    "查询 NCBI 收录的表达和基因组数据。"
+  ],
+  "gwas-database": [
+    "GWAS 数据库",
+    "查询全基因组关联研究目录中的变异与性状关联。"
+  ],
+  "hmdb-database": [
+    "HMDB 数据库",
+    "访问人类代谢组数据库。"
+  ],
+  "imaging-data-commons": [
+    "公共医学影像库",
+    "查询美国国家癌症研究所公开的肿瘤影像。"
+  ],
+  "kegg-database": [
+    "KEGG 数据库",
+    "访问 KEGG 数据，仅供学术使用。"
+  ],
+  "metabolomics-workbench-database": [
+    "代谢组学工作台",
+    "访问 NIH 代谢组学研究数据库。"
+  ],
+  "ncats-arax": [
+    "NCATS ARAX",
+    "查询有来源记录的生物医学知识图谱关系。"
+  ],
+  "onekgpd": [
+    "千人基因组计划",
+    "查看千人基因组计划数据集的个体级记录。"
+  ],
+  "ontology-term-resolution": [
+    "本体术语解析",
+    "将科研标签映射到本体术语标识符，并通过 EBI 服务核验。"
+  ],
+  "openalex-database": [
+    "OpenAlex 数据库",
+    "检索和分析学术文献。"
+  ],
+  "opentargets-database": [
+    "Open Targets 数据库",
+    "查询靶点与疾病关联、安全性和遗传学证据。"
+  ],
+  "pdb-database": [
+    "PDB 数据库",
+    "查询蛋白质和核酸的三维结构资料。"
+  ],
+  "primekg": [
+    "PrimeKG",
+    "查看精准医学知识图谱中的基因、药物、疾病和表型关系。"
+  ],
+  "pubchem-database": [
+    "PubChem 数据库",
+    "查询化合物信息。"
+  ],
+  "pubmed-database": [
+    "PubMed 数据库",
+    "检索医学文献。"
+  ],
+  "reactome-database": [
+    "Reactome 数据库",
+    "查询生物通路、分子相互作用和系统生物学资料。"
+  ],
+  "string-database": [
+    "STRING 数据库",
+    "查询蛋白质相互作用记录。"
+  ],
+  "uniprot-database": [
+    "UniProt 数据库",
+    "访问蛋白质信息资源。"
+  ],
+  "usfiscaldata": [
+    "美国财政数据",
+    "查询美国公共财政数据。"
+  ],
+  "uspto-database": [
+    "美国专利商标数据库",
+    "检索专利、商标、审查历史、转让和引用记录。"
+  ],
+  "zinc-database": [
+    "ZINC 数据库",
+    "访问可购化合物目录。"
+  ],
+  "docx": [
+    "Word 文档",
+    "创建、读取和编辑 Word 文档及模板。"
+  ],
+  "pdf": [
+    "PDF 文档",
+    "处理 PDF 文件。"
+  ],
+  "pptx": [
+    "PowerPoint 演示文稿",
+    "读取、创建或编辑演示文稿和模板。"
+  ],
+  "xlsx": [
+    "Excel 工作簿",
+    "创建、编辑、分析和转换 Excel 电子表格。"
+  ],
+  "autogpt-agents": [
+    "AutoGPT 智能体",
+    "构建和部署持续运行的自主智能体。"
+  ],
+  "blip-2-vision-language": [
+    "BLIP-2 视觉语言模型",
+    "连接冻结图像编码器和大语言模型的预训练框架。"
+  ],
+  "chroma": [
+    "Chroma",
+    "面向人工智能应用的开源向量数据库。"
+  ],
+  "clip": [
+    "CLIP",
+    "OpenAI 的视觉与语言关联模型。"
+  ],
+  "constitutional-ai": [
+    "宪法式人工智能",
+    "Anthropic 通过自我改进减少模型有害行为的训练方法。"
+  ],
+  "crewai-multi-agent": [
+    "CrewAI 多智能体协作",
+    "协调多个自主智能体完成协作任务。"
+  ],
+  "dspy": [
+    "DSPy",
+    "通过声明式编程构建语言模型系统，优化提示词并组织检索增强与智能体模块。"
+  ],
+  "faiss": [
+    "FAISS",
+    "高效检索和聚类稠密向量。"
+  ],
+  "guidance": [
+    "Guidance",
+    "使用正则表达式和语法约束语言模型的结构化输出。"
+  ],
+  "hugging-face-cli": [
+    "Hugging Face 命令行",
+    "使用 hf 命令行操作 Hugging Face Hub。"
+  ],
+  "hugging-face-tool-builder": [
+    "Hugging Face 工具开发",
+    "使用 Hugging Face 接口数据构建工具和脚本。"
+  ],
+  "huggingface-tokenizers": [
+    "Hugging Face 分词器",
+    "面向研究和生产环境的高速分词工具。"
+  ],
+  "instructor": [
+    "Instructor",
+    "从模型回答提取结构化数据，支持类型验证、重试和流式结果。"
+  ],
+  "langchain": [
+    "LangChain",
+    "使用智能体、调用链和检索增强生成构建语言模型应用。"
+  ],
+  "langsmith-observability": [
+    "LangSmith 监控",
+    "追踪、评估和监控语言模型应用。"
+  ],
+  "llamaguard": [
+    "Llama Guard",
+    "Meta 用于审核大语言模型输入和输出的专用模型。"
+  ],
+  "llamaindex": [
+    "LlamaIndex",
+    "构建检索增强生成应用的数据框架。"
+  ],
+  "llava": [
+    "LLaVA",
+    "结合语言与视觉能力的多模态助手。"
+  ],
+  "llm-as-judge-evaluation": [
+    "模型裁判评估",
+    "使用先进模型评判其他大语言模型的输出。"
+  ],
+  "long-context": [
+    "长上下文",
+    "通过位置编码和插值技术扩展模型的上下文窗口。"
+  ],
+  "nemo-guardrails": [
+    "NeMo Guardrails",
+    "NVIDIA 的大语言模型应用运行时安全框架。"
+  ],
+  "outlines": [
+    "Outlines",
+    "为本地模型生成的 JSON、XML 和代码提供结构与类型约束。"
+  ],
+  "pinecone": [
+    "Pinecone",
+    "面向生产应用的托管向量数据库。"
+  ],
+  "qdrant-vector-search": [
+    "Qdrant 向量搜索",
+    "为检索增强生成和语义搜索提供高性能向量相似度检索。"
+  ],
+  "segment-anything-model": [
+    "通用图像分割",
+    "支持零样本迁移的 Segment Anything 图像分割模型。"
+  ],
+  "sentence-transformers": [
+    "Sentence Transformers",
+    "为句子、文本和图像生成向量表示。"
+  ],
+  "sentencepiece": [
+    "SentencePiece",
+    "直接处理 Unicode 文本的语言无关分词器。"
+  ],
+  "stable-diffusion-image-generation": [
+    "Stable Diffusion 图像生成",
+    "通过 Hugging Face Diffusers 由文字生成图像。"
+  ],
+  "transformers": [
+    "Transformers",
+    "使用预训练模型处理自然语言、视觉、音频和多模态任务。"
+  ],
+  "whisper": [
+    "Whisper",
+    "OpenAI 的通用语音识别模型。"
+  ],
+  "gguf-quantization": [
+    "GGUF 量化",
+    "使用 GGUF 格式和 llama.cpp 量化提升 CPU 或 GPU 推理效率。"
+  ],
+  "groq-inference": [
+    "Groq 推理",
+    "在专用 LPU 硬件上运行大语言模型推理。"
+  ],
+  "llama-cpp": [
+    "llama.cpp",
+    "在 CPU、Apple 芯片和消费级 GPU 上运行大语言模型。"
+  ],
+  "miles-rl-training": [
+    "miles 强化学习",
+    "使用面向生产环境的 slime 分支开展强化学习训练。"
+  ],
+  "phoenix-observability": [
+    "Phoenix 监控",
+    "追踪、评估和监控大语言模型运行情况的开源平台。"
+  ],
+  "serving-llms-vllm": [
+    "vLLM 推理服务",
+    "通过分页注意力和连续批处理提高模型服务吞吐量。"
+  ],
+  "sglang": [
+    "SGLang",
+    "利用前缀缓存提供快速结构化生成和模型服务。"
+  ],
+  "speculative-decoding": [
+    "推测解码",
+    "使用推测解码、多预测头和前瞻解码加速模型推理。"
+  ],
+  "tensorrt-llm": [
+    "TensorRT-LLM",
+    "用 NVIDIA TensorRT 提高推理吞吐量并降低延迟。"
+  ],
+  "adaptyv": [
+    "Adaptyv",
+    "蛋白质测试与验证云平台。"
+  ],
+  "awq-quantization": [
+    "AWQ 量化",
+    "使用激活感知权重量化将大语言模型压缩为 4 位。"
+  ],
+  "axolotl": [
+    "Axolotl",
+    "通过 YAML 配置进行模型微调、偏好优化和多模态训练。"
+  ],
+  "colab-finetuning": [
+    "Colab 微调",
+    "从 OpenScience 使用 Google Colab 的 GPU 微调模型。"
+  ],
+  "deepspeed": [
+    "DeepSpeed",
+    "支持 ZeRO 优化、流水线并行、混合精度和稀疏注意力的分布式训练框架。"
+  ],
+  "distributed-llm-pretraining-torchtitan": [
+    "TorchTitan 分布式预训练",
+    "用 PyTorch 原生框架进行四维并行预训练。"
+  ],
+  "evaluating-code-models": [
+    "代码模型评测",
+    "在 HumanEval、MBPP 等基准上使用 pass@k 评估代码生成能力。"
+  ],
+  "evaluating-llms-harness": [
+    "语言模型基准评测",
+    "通过评测框架在 60 多项学术基准上评估大语言模型。"
+  ],
+  "fine-tuning-with-trl": [
+    "TRL 微调",
+    "进行指令微调、偏好对齐、奖励优化和奖励模型训练。"
+  ],
+  "geniml": [
+    "Geniml",
+    "面向基因组区间数据的机器学习工具。"
+  ],
+  "gptq": [
+    "GPTQ",
+    "对训练完成的大语言模型进行 4 位量化。"
+  ],
+  "grpo-rl-training": [
+    "GRPO 强化学习",
+    "使用 TRL 进行推理能力和特定任务的强化学习微调。"
+  ],
+  "hqq-quantization": [
+    "HQQ 量化",
+    "无需校准数据的半二次量化方法。"
+  ],
+  "hugging-face-evaluation": [
+    "Hugging Face 评测",
+    "在模型卡片中添加和管理评测结果。"
+  ],
+  "hugging-face-model-trainer": [
+    "Hugging Face 模型训练",
+    "通过 Hugging Face Jobs 和 TRL 训练或微调语言模型。"
+  ],
+  "huggingface-accelerate": [
+    "Accelerate",
+    "简化分布式训练的编程接口。"
+  ],
+  "implementing-llms-litgpt": [
+    "LitGPT 模型实现",
+    "使用 Lightning AI 的 LitGPT 实现和训练多种语言模型架构。"
+  ],
+  "knowledge-distillation": [
+    "知识蒸馏",
+    "将教师模型的知识迁移到规模更小的学生模型中。"
+  ],
+  "llama-factory": [
+    "LLaMA-Factory",
+    "通过可视化界面微调多种模型，支持量化和多模态训练。"
+  ],
+  "mamba-architecture": [
+    "Mamba 架构",
+    "计算复杂度随序列长度线性增长的状态空间模型。"
+  ],
+  "ml-benchmark-evaluation": [
+    "机器学习基准评测",
+    "按规范方法在已有基准上评估机器学习模型。"
+  ],
+  "mlflow": [
+    "MLflow",
+    "跟踪实验、管理模型版本、部署服务和复现实验。"
+  ],
+  "model-economics": [
+    "模型经济性",
+    "估算专用大语言模型开发成本并分析投资回报。"
+  ],
+  "model-merging": [
+    "模型合并",
+    "使用 mergekit 合并多个微调模型，无需重新训练。"
+  ],
+  "model-pruning": [
+    "模型剪枝",
+    "通过 Wanda、SparseGPT 等剪枝方法压缩模型并加速推理。"
+  ],
+  "moe-training": [
+    "混合专家模型训练",
+    "使用 DeepSpeed 或 Hugging Face 训练 MoE 模型。"
+  ],
+  "nanogpt": [
+    "nanoGPT",
+    "约 300 行代码的教学版 GPT 实现。"
+  ],
+  "nemo-curator": [
+    "NeMo Curator",
+    "使用 GPU 加速语言模型训练数据的整理。"
+  ],
+  "nemo-evaluator-sdk": [
+    "NeMo 评测工具包",
+    "整合多种评测框架和后端，支持百余项模型基准测试。"
+  ],
+  "nnsight-remote-interpretability": [
+    "NNsight 可解释性",
+    "检查神经网络内部机制，支持通过 NDIF 远程运行。"
+  ],
+  "openrlhf-training": [
+    "OpenRLHF",
+    "使用 Ray 和 vLLM 加速基于人类反馈的强化学习。"
+  ],
+  "optimizing-attention-flash": [
+    "FlashAttention 优化",
+    "提高注意力计算速度并减少显存占用。"
+  ],
+  "peft-fine-tuning": [
+    "PEFT 微调",
+    "使用 LoRA、QLoRA 等方法进行参数高效微调。"
+  ],
+  "prime-intellect": [
+    "Prime Intellect",
+    "查看账户身份并规划计算或训练任务。"
+  ],
+  "pufferlib": [
+    "PufferLib",
+    "面向高速、大规模训练的强化学习框架。"
+  ],
+  "pytorch-fsdp": [
+    "PyTorch FSDP",
+    "使用全分片数据并行、混合精度和 CPU 卸载进行训练。"
+  ],
+  "pytorch-lightning": [
+    "PyTorch Lightning",
+    "通过训练器、分布式训练和回调机制简化 PyTorch 开发。"
+  ],
+  "pyvene-interventions": [
+    "PyVene 干预分析",
+    "使用声明式框架对 PyTorch 模型开展因果干预研究。"
+  ],
+  "quantizing-models-bitsandbytes": [
+    "bitsandbytes 量化",
+    "使用 8 位或 4 位量化降低语言模型的内存需求。"
+  ],
+  "ray-train": [
+    "Ray Train",
+    "跨集群组织分布式训练。"
+  ],
+  "rwkv-architecture": [
+    "RWKV 架构",
+    "融合循环网络与 Transformer 的线性复杂度推理架构。"
+  ],
+  "simpo-training": [
+    "SimPO 训练",
+    "使用简单偏好优化进行语言模型对齐。"
+  ],
+  "sparse-autoencoder-training": [
+    "稀疏自编码器训练",
+    "用 SAELens 将神经网络激活分解为可解释特征。"
+  ],
+  "stable-baselines3": [
+    "Stable Baselines3",
+    "提供多种强化学习算法及统一编程接口。"
+  ],
+  "tensorboard": [
+    "TensorBoard",
+    "可视化训练指标和计算图，调试模型、比较实验并分析性能。"
+  ],
+  "torchforge-rl-training": [
+    "TorchForge 强化学习",
+    "用 Meta 的 PyTorch 原生框架进行智能体强化学习。"
+  ],
+  "training-data-pipeline": [
+    "训练数据管线",
+    "从已有数据、模型蒸馏和合成数据构建专用训练集。"
+  ],
+  "training-llms-megatron": [
+    "Megatron 模型训练",
+    "用 NVIDIA Megatron-Core 和并行策略训练大语言模型。"
+  ],
+  "transformer-lens-interpretability": [
+    "TransformerLens 可解释性",
+    "通过挂钩点和激活缓存研究 Transformer 内部机制。"
+  ],
+  "unsloth-fine-tuning": [
+    "Unsloth 微调",
+    "加快大语言模型微调并降低显存需求。"
+  ],
+  "verl-rl-training": [
+    "verl 强化学习",
+    "使用火山引擎开源框架开展语言模型强化学习训练。"
+  ],
+  "weights-and-biases": [
+    "Weights & Biases",
+    "记录实验、实时查看训练、搜索超参数并管理模型版本。"
+  ],
+  "checkpoint": [
+    "保存检查点",
+    "根据会话的持久化状态保存本地恢复包。"
+  ],
+  "compact": [
+    "压缩上下文",
+    "将当前对话内容整理为简明摘要。"
+  ],
+  "coq": [
+    "Coq 与 Rocq",
+    "管理证明项目，搜索定理并核查证明和假设。"
+  ],
+  "get-available-resources": [
+    "查看可用资源",
+    "在计算密集型任务前检查 CPU、GPU、内存和磁盘空间。"
+  ],
+  "goal": [
+    "设置目标",
+    "为当前会话明确任务目标、成功标准和停止条件。"
+  ],
+  "handoff": [
+    "任务交接",
+    "整理一份其他智能体可以独立使用的接续材料。"
+  ],
+  "hugging-face-jobs": [
+    "Hugging Face 作业",
+    "通过 Hugging Face Jobs 运行计算任务。"
+  ],
+  "hugging-face-trackio": [
+    "Trackio 实验跟踪",
+    "记录并可视化机器学习训练实验。"
+  ],
+  "init": [
+    "初始化项目",
+    "创建或更新项目的 AGENTS.md 指令文件。"
+  ],
+  "iso-13485-certification": [
+    "ISO 13485 认证",
+    "为医疗器械质量管理体系认证准备文档。"
+  ],
+  "iso-standards-readiness": [
+    "ISO 标准准备度评估",
+    "按质量管理、风险管理和实验室能力标准整理并审核证明材料。"
+  ],
+  "lab-hardware-cad": [
+    "实验室硬件建模",
+    "创建参数化设备与夹具模型，导出 STEP、STL 和 DXF 文件。"
+  ],
+  "labarchive-integration": [
+    "电子实验记录本",
+    "连接电子实验记录本接口。"
+  ],
+  "lean4-mathlib": [
+    "Lean 4 与 Mathlib",
+    "管理 Lean 项目、搜索定理并核查证明完整性和公理依赖。"
+  ],
+  "liteparse": [
+    "LiteParse",
+    "在本地解析和转换 PDF、Office 文档与图像，按版面提取文字。"
+  ],
+  "plan": [
+    "规划模式",
+    "进入只读模式，提出可供决策的计划。"
+  ],
+  "skill-installer": [
+    "技能安装器",
+    "从公开 Git 仓库安装或移除第三方 OpenScience 技能。"
+  ],
+  "stop": [
+    "停止任务",
+    "停止当前会话中正在进行的工作。"
+  ],
+  "astronomy-inference": [
+    "天文学推断",
+    "处理星等、周期分析、采样诊断和 Astropy 约定。"
+  ],
+  "astropy": [
+    "Astropy",
+    "用于天文学与天体物理学的综合 Python 库。"
+  ],
+  "autoregressive-neural-pde-solver": [
+    "自回归神经偏微分方程求解器",
+    "训练 FNO、DeepONet 和 CNO 等自回归神经求解器。"
+  ],
+  "bayesian-inference": [
+    "贝叶斯推断",
+    "用马尔可夫链蒙特卡洛方法和概率编程估计模型参数。"
+  ],
+  "conservation-law-discovery": [
+    "守恒律发现",
+    "根据轨迹数据识别守恒量与对称性。"
+  ],
+  "dimensional-analysis": [
+    "量纲分析",
+    "进行无量纲化、单位核查和特征尺度估算。"
+  ],
+  "dynamical-systems": [
+    "动力系统",
+    "分析非线性系统的相图、不动点、稳定性、分岔和混沌现象。"
+  ],
+  "energy-systems": [
+    "能源系统",
+    "处理能源单位、容量因子、平准化度电成本、调度模型和时区。"
+  ],
+  "fluid-dynamics": [
+    "流体力学",
+    "计算流场、涡旋、湍流统计及升阻力。"
+  ],
+  "fluidsim": [
+    "Fluidsim",
+    "基于 Python 的计算流体力学仿真框架。"
+  ],
+  "geoscience-data": [
+    "地球科学数据",
+    "按 CF 约定处理 NetCDF、栅格、坐标系、矢量数据和面积加权。"
+  ],
+  "hamiltonian-mechanics": [
+    "哈密顿力学",
+    "研究辛积分、哈密顿方程、泊松括号、正则变换和 KAM 理论。"
+  ],
+  "neural-operator": [
+    "神经算子",
+    "训练 FNO 和 DeepONet 学习参数化偏微分方程的解映射。"
+  ],
+  "ode-solver": [
+    "常微分方程求解",
+    "求解常微分方程初值与边值问题。"
+  ],
+  "openpiv": [
+    "OpenPIV",
+    "使用粒子图像测速方法分析流场。"
+  ],
+  "pde-solver": [
+    "偏微分方程求解",
+    "使用有限差分法、谱方法或物理信息神经网络求解偏微分方程。"
+  ],
+  "physics-databases": [
+    "物理数据库",
+    "查询物理常数、化学与材料数据、粒子资料和整数序列。"
+  ],
+  "physics-fitting": [
+    "物理数据拟合",
+    "进行非线性拟合、误差传播、残差诊断、置信区间估计和模型比较。"
+  ],
+  "physics-visualization": [
+    "物理可视化",
+    "绘制矢量场、流线、等值线、曲面、相空间和频谱图。"
+  ],
+  "pinn-training": [
+    "物理信息神经网络训练",
+    "使用 DeepXDE 训练物理信息神经网络。"
+  ],
+  "pymatgen": [
+    "pymatgen",
+    "材料科学计算工具包。"
+  ],
+  "shock-capturing-neural-operators": [
+    "间断解神经算子",
+    "研究激波、接触间断和陡峭梯度下的神经算子结构与方法。"
+  ],
+  "sindy-identification": [
+    "SINDy 系统辨识",
+    "从时间序列中稀疏辨识非线性动力系统的控制方程。"
+  ],
+  "spectral-analysis": [
+    "频谱分析",
+    "使用快速傅里叶变换、功率谱、时频图、小波和相干性分析信号。"
+  ],
+  "statistical-mechanics": [
+    "统计力学",
+    "用蒙特卡洛模拟研究伊辛模型、热力学观测量和临界现象。"
+  ],
+  "symbolic-regression": [
+    "符号回归",
+    "用 PySR 的演化式符号回归从数据中发现控制方程。"
+  ],
+  "uncertainty-and-units": [
+    "不确定度与单位",
+    "跟踪科学计算中的物理单位并传播测量不确定度。"
+  ],
+  "wave-propagation": [
+    "波传播",
+    "模拟声波、电磁波、弹性波和量子波的传播。"
+  ],
+  "cirq": [
+    "Cirq",
+    "Google 的量子计算框架。"
+  ],
+  "pennylane": [
+    "PennyLane",
+    "支持自动微分、兼容多种硬件的量子机器学习框架。"
+  ],
+  "qiskit": [
+    "Qiskit",
+    "IBM 的量子计算框架。"
+  ],
+  "qutip": [
+    "QuTiP",
+    "开放量子系统的量子物理模拟库。"
+  ],
+  "compare": [
+    "对比分析",
+    "以明确、公平的标准比较运行结果、产物、方法、模型或论断。"
+  ],
+  "experimental-design": [
+    "实验设计",
+    "在收集数据前确定实验设计、随机化、区组和处理组合。"
+  ],
+  "export": [
+    "导出成果",
+    "按指定格式整理结果，附来源、复现说明和已知缺口。"
+  ],
+  "market-research-reports": [
+    "市场研究报告",
+    "参考咨询机构的写作方式编制详尽的市场研究报告。"
+  ],
+  "paper-lookup": [
+    "论文检索",
+    "通过多个学术接口检索论文、预印本、引用及开放全文，保留可复查的来源。"
+  ],
+  "patent-mining": [
+    "专利挖掘",
+    "查询专利族、分类号、权利要求和时间信息，记录检索条件。"
+  ],
+  "research-grants": [
+    "科研基金申请",
+    "撰写面向美国 NSF、NIH、DOE 和 DARPA 等机构的研究计划书。"
+  ],
+  "review": [
+    "独立审查",
+    "审核代码、结果、论断或交付物，按优先级列出有证据支持的问题。"
+  ],
+  "scholar-evaluation": [
+    "学术成果评估",
+    "按严谨性、方法、证据、写作和投稿准备程度评估学术工作。"
+  ],
+  "statistical-power": [
+    "统计功效",
+    "为研究规划计算样本量和统计功效。"
+  ],
+  "dna-visualization": [
+    "核酸可视化",
+    "绘制适合出版的 DNA 和 RNA 图示。"
+  ],
+  "infographics": [
+    "信息图（实验性）",
+    "使用 Nano Banana Pro 生成并迭代优化信息图。"
+  ],
+  "matplotlib": [
+    "Matplotlib",
+    "支持细粒度自定义的底层绘图库。"
+  ],
+  "plotly": [
+    "Plotly",
+    "交互式可视化库。"
+  ],
+  "protein-diagram": [
+    "蛋白质图示",
+    "绘制适合出版的蛋白质分析图表。"
+  ],
+  "seaborn": [
+    "Seaborn",
+    "与 pandas 集成的统计可视化库。"
+  ],
+  "hugging-face-paper-publisher": [
+    "Hugging Face 论文发布",
+    "在 Hugging Face Hub 上发布和管理研究论文。"
+  ],
+  "latex-posters": [
+    "LaTeX 学术海报",
+    "使用 beamerposter、tikzposter 或 baposter 制作科研海报。"
+  ],
+  "markdown-mermaid-writing": [
+    "Markdown 与 Mermaid 写作",
+    "编写 Markdown 文档和 Mermaid 图表。"
+  ],
+  "paper-2-web": [
+    "论文展示转换",
+    "将学术论文转换为交互网站、演示视频或会议海报。"
+  ],
+  "pptx-posters": [
+    "演示文稿海报",
+    "用 HTML 和 CSS 创建可导出为 PDF 或 PPTX 的科研海报。"
+  ],
+  "pyzotero": [
+    "Pyzotero",
+    "通过 Python 客户端访问和管理 Zotero 文献库。"
+  ],
+  "scientific-slides": [
+    "科研幻灯片（实验性）",
+    "使用 Nano Banana Pro 制作学术报告演示文稿。"
+  ],
+  "zotero-local": [
+    "本地 Zotero 文献库",
+    "在明确要求时读取或搜索本地 Zotero 文献。"
+  ]
+}
